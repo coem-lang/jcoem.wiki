@@ -1,6 +1,6 @@
-## Overview
+Based on Robert Nystrom's [Crafting Interpreters](https://craftinginterpreters.com/).
 
-### Files
+# Files
 
 - [`Coem.java`](https://github.com/coem-lang/jcoem/blob/master/src/main/java/com/ky/coem/Coem.java) takes an input, either one line of code in an interactive prompt or a file containing source code, and runs the code.
 - [`Scanner.java`](https://github.com/coem-lang/jcoem/blob/master/src/main/java/com/ky/coem/Scanner.java) takes a source string and returns a List of `Token`s.
@@ -12,7 +12,7 @@
 - [`Stmt.java`](https://github.com/coem-lang/jcoem/blob/master/src/main/java/com/ky/coem/Stmt.java) describes different types of statements.
 - [`Expr.java`](https://github.com/coem-lang/jcoem/blob/master/src/main/java/com/ky/coem/Expr.java) describes different types of expressions.
 
-### Flow
+# Flow
 
 This is a rough explanation for how the program works, as I currently understand it. There wil probably be some misunderstandings in here, as I'm still learning!
 
